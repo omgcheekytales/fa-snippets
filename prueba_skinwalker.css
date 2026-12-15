@@ -254,7 +254,7 @@ form#skinWalker-form {
   margin: auto;
   width: var(--skinwalker-form-w);
   height: var(--skinwalker-form-h);
-  border: var(--skinwalker-border2);
+  border: var(--border);
   backdrop-filter: var(--filter-blur);
   box-shadow: 0 0 0 100vmax rgba(6, 6, 8, .72);
   color: var(--clr-text);
@@ -263,6 +263,7 @@ form#skinWalker-form {
   }
   & h3 {
     font-size: var(--fs-sm);
+    background-color: var(--bg-darker);
     padding: var(--pad-s);
   }
   & #skinWalker-close {
@@ -324,21 +325,24 @@ form#skinWalker-form {
     }
   }
   & #skinWalker-submit {
-    font:700 .8rem monospace;
+    font: var(--fw-regular) var(--fs-sm) var(--font-type-subtitle);
     text-transform:uppercase;
-    color:var(--skinwalker-subtitle);
-    text-align:center;
-    padding:1em;
-    border:0;
-    outline:0;
-    background:var(--skinwalker-bckg2);
-    display:block;
-    width:-webkit-fill-available;
-    cursor:pointer;
-    transition:ease .3s;
+    color: var(--clr-text);
+    text-align: center;
+    padding: var(--pad-s);
+    border: 0;
+    outline: 0;
+    background: transparent;
+    display: block;
+    width: -webkit-fill-available;
+    cursor: pointer;
+    background-image: linear-gradient(var(--groupbody-25), var(--groupbody-25));
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    background-size: 0 100%;
+    transition: background-size var(--duration-base) var(--ease-out);
     &:hover {
-      background:var(--skinwalker-bckg3);
-      color:var(--skinwalker-title);
+      background-size: 100% 100%;
     }
   }
 }
